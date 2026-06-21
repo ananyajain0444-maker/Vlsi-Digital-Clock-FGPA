@@ -134,3 +134,29 @@ gtkwave sim/waveform.vcd
 
 ----
 
+## 📚 Learning Outcomes
+- Understood RTL design flow using Verilog HDL
+- Learned modular design of digital systems (counters, FSM, display logic)
+- Gained experience in FPGA-based digital clock architecture
+- Implemented simulation and waveform analysis using testbench
+- Improved understanding of synchronous digital system design
+
+---
+
+## 🚀 Future Improvements
+- Integration of external sensors (I2C/SPI based modules)
+- FPGA hardware implementation on real board
+- Power optimization for low-power embedded applications
+- Addition of UART communication for external control
+- Enhanced GUI-based monitoring system for simulation results
+
+---
+
+## 📄 License
+This project is licensed under the MIT License. You are free to use, modify, and distribute this project with proper attribution.
+
+---
+
+## 👨‍💻 Author
+Ananya Jain
+

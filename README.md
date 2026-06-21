@@ -121,13 +121,15 @@ The system operates using a **state transition mechanism**:
 ## 🚀 How to Run Project
 
 ### 1️⃣ Compile RTL + Testbench
-```bash
+
 iverilog -o sim.out rtl/*.v tb/*.v
 
-2️⃣ Run Simulation
+### 2️⃣ Run Simulation
+
 vvp sim.out
 
-3️⃣ View Waveform
+### 3️⃣ View Waveform
+
 gtkwave sim/waveform.vcd
 
 ----

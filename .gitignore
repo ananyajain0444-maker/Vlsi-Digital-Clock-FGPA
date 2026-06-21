@@ -1,0 +1,30 @@
+# =====================================================
+# 🧪 Simulation / Compilation Outputs
+# =====================================================
+*.vcd
+*.out
+*.o
+*.log
+*.vvp
+*.dump
+sim.out
+
+# GTKWave files
+*.gtkw
+
+# =====================================================
+# 🐍 Python cache
+# =====================================================
+__pycache__/
+*.pyc
+
+# =====================================================
+# 📁 OS files
+# =====================================================
+.DS_Store
+Thumbs.db
+
+# =====================================================
+# 📊 Generated images (optional: keep if you want GitHub previews)
+# If you DON'T want images tracked, uncomment below:
+# images/
